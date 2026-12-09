@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أذكار</string>
+    <string name="interval_label">كل كام دقيقة؟</string>
+    <string name="interval_hint">20</string>
+    <string name="start">تشغيل</string>
+    <string name="stop">إيقاف</string>
+    <string name="next_idle">مش شغال</string>
+    <string name="next_in">الذكر الجاي بعد %1$s</string>
+    <string name="bad_interval">اكتب رقم من 1 لـ 720</string>
+    <string name="notify_title">ذكر</string>
+    <string name="notify_starting">بدأ الأذكار</string>
+    <string name="notify_channel">الأذكار</string>
+</resources>
